@@ -69,7 +69,10 @@ CONTRIBUTING.md
 
 ## Auto-fixes
 https://clbin.com/LMZH6
+
 https://clbin.com/iagyB
 
+
 https://github.com/asrikanth27/interactive-coding-challenges/blob/coala-ci-patches/sans-whitespace.diff
+
 https://github.com/asrikanth27/interactive-coding-challenges/blob/coala-ci-patches/with-whitespace.diff
