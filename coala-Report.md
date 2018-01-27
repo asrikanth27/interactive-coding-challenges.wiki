@@ -29,35 +29,41 @@ Which file types had errors? ...
 ## Errors
 
 ###InvalidLinkBear
+
 .travis.yml
 |   9| ••••cat•.coafile•|•curl•-F•'clbin=<-'•https://clbin.com•2>/dev/null;
 |    | [NORMAL] InvalidLinkBear:
 |    | Broken link - unable to connect to https://clbin.com (HTTP Error: 404)
 
 ###PycodestyleBear
+
 recursion_dynamic/grid_path/test_grid_path.py
 |  24| ••••••••••••••••••••(5,•1),•(5,•2),•(6,•2),•
 |    | [NORMAL] PycodestyleBear (W291):
 |    | W291 trailing whitespace'
 
 ###LineLengthBear
+
 CONTRIBUTING.md
 |  53| Challenges•have•multiple•solutions.••If•adding•new•solutions•to•existing•challenges:
 |    | [NORMAL] LineLengthBear:
 |    | Line is longer than allowed. (84 > 79)
 
 ###MarkdownBear
+
 |  93|  93| ### Hints
 |  94|  94| 
 |    | [NORMAL] MarkdownBear:
 |    | The text does not comply to the set style.
 
 ###GNUIndentBear
+
 |    | [NORMAL] GNUIndentBear:
 |    | Indentation can be improved.
 |----|    | /app/arrays_strings/reverse_string/reverse_string.cpp
 |    |++++| /app/arrays_strings/reverse_string/reverse_string.cpp
 
 ###CPPCleanBear
+
 |    | [NORMAL] CPPCleanBear:
 |    | 'Reverse' not found in any directly #included header
